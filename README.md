@@ -3,7 +3,7 @@
 
 <h2>👨‍💻 Information Technology Projects:</h2>
 
-  - [Active Directory Home Lab](https://github.com/Lilas53/ticket-lifecycle)
+  - [Active Directory Home Lab](https://github.com/Lilas53/ActiveDirectoryLab)
 
 <h2>🤳Connect with me:</h2>
 
