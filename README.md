@@ -3,8 +3,7 @@
 
 <h2>👨‍💻 Information Technology Projects:</h2>
 
-- <b>Active Directory Home Lab</b>
-  - [osTicket: Ticket Lifecycle Examples](https://github.com/Lilas53/ticket-lifecycle)
+  - [Active Directory Home Lab](https://github.com/Lilas53/ticket-lifecycle)
 
 <h2>🤳Connect with me:</h2>
 
